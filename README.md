@@ -10,10 +10,9 @@
 
 | Kategori | Teknolojiler & Araçlar |
 | :--- | :--- |
-| **Diller** | `Python`, `JavaScript`, `Java`, `Bash` |
-| **Backend & Veritabanı** | `Django`, `Django REST Framework (DRF)`, `FastAPI`, `Spring`, `MySQL`, `SQLite`, `MongoDB` |
+| **Diller** | `Python`, `JavaScript`, `Java` |
+| **Backend & Veritabanı** | `Django`, `Spring`, `MySQL`, `MongoDB` |
 | **Yapay Zeka & Veri Bilimi** | `PyTorch`, `Scikit-learn`, `Pandas`, `NumPy`, `XGBoost`, `LangChain`, `vLLM` |
-| **Frontend** | `React.js`, `HTML5`, `CSS3` |
 | **DevOps & Araçlar** | `Docker`, `AWS`, `Git`, `GitHub Actions (CI/CD)`, `Scapy`, `MCP` |
 
 ---
