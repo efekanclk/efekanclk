@@ -1,54 +1,57 @@
-# Selam, ben Efekan <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
+# <div align="center">Selamlar, ben Efekan <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"></div>
 
+<div align="center">
+  Ankara Üniversitesi'nde <b>Yazılım Mühendisliği</b> okuyorum. Ölçeklenebilir backend mimarileri, makine öğrenmesi modelleri ve veri odaklı sistemler tasarlamaya tutkulu bir yazılım geliştiricisiyim. 🚀
+</div>
 
-Ankara Üniversitesi'nde **Yazılım Mühendisliği** okuyorum. Ölçeklenebilir backend mimarileri, makine öğrenmesi modelleri ve veri odaklı sistemler tasarlamayı seven bir yazılım geliştiriciyim.
+---
 
-### 💻 Kullandığım Teknolojiler
-- **Diller:** Python, JavaScript, Java, Bash
-- **Backend & Veritabanı:** Django, Django REST Framework (DRF), MySQL, SQLite
-- **Yapay Zeka & Veri Bilimi:** PyTorch, Scikit-learn, Pandas, NumPy, XGBoost
-- **Frontend:** React.js, HTML5, CSS3
-- **DevOps & Diğer:** Docker, AWS, Git, GitHub Actions (CI/CD), Scapy
+### 💻 Teknolojiler & Yetkinlikler
+
+| Kategori | Teknolojiler & Araçlar |
+| :--- | :--- |
+| **Diller** | `Python`, `JavaScript`, `Java`, `Bash` |
+| **Backend & Veritabanı** | `Django`, `Django REST Framework (DRF)`, `FastAPI`, `Spring`, `MySQL`, `SQLite`, `MongoDB` |
+| **Yapay Zeka & Veri Bilimi** | `PyTorch`, `Scikit-learn`, `Pandas`, `NumPy`, `XGBoost`, `LangChain`, `vLLM` |
+| **Frontend** | `React.js`, `HTML5`, `CSS3` |
+| **DevOps & Araçlar** | `Docker`, `AWS`, `Git`, `GitHub Actions (CI/CD)`, `Scapy`, `MCP` |
 
 ---
 
 ### 🚀 Öne Çıkan Projeler
 
-#### [KurbanLink (TÜBİTAK 2209-A)](https://github.com/efekanclk/KurbanLink)
-Kapsamlı bir pazar yeri (marketplace) platformu. Rol tabanlı yetkilendirme ve içerik tabanlı öneri motoru içerir.
-* **Teknolojiler:** `Django`, `Django REST Framework`, `AWS`, `MySQL`, `GitHub Actions`
+* **[CVLangelo](https://github.com/oralet86/CVlangelo)**  
+  > *"The sculpture is already complete within the marble block..."*  
+  AI destekli CV özelleştirme uygulaması. Tek bir kapsamlı master CV'den yola çıkarak; iş ilanlarını analiz eder, semantik arama ile en ilgili deneyimleri seçer, GitHub entegrasyonuyla repoları inceler ve rol için en uygun CV'yi hedeflenen platforma (Google Docs, Figma, Canva vb.) aktarır.  
+  * **Geliştiriciler:** Mert Fıçıcı, Efekan Çelik  
+  * **Teknolojiler:** `FastAPI`, `React.js`, `LangChain`, `MongoDB`, `Beanie ORM`, `vLLM`, `GitHub MCP`
 
-#### [Ağ Saldırı Tespiti (ML-IDS)](https://github.com/efekanclk)
-Ağ trafiği verileri üzerinden anomali tespiti yapan makine öğrenmesi projesi. Saldırı türü bazlı performans değerlendirmeleri yapılmıştır.
-* **Teknolojiler:** `Python`, `PyTorch`, `Scikit-learn`, `CNN-LSTM`, `XGBoost`
+* **[KurbanLink (TÜBİTAK 2209-A)](https://github.com/efekanclk/KurbanLink)**  
+  Kapsamlı bir pazar yeri (marketplace) platformu. Rol tabanlı yetkilendirme ve içerik tabanlı öneri motoru içerir.  
+  * **Teknolojiler:** `Django`, `Django REST Framework`, `AWS`, `MySQL`, `GitHub Actions`
 
-#### [becayisbul.com (MVP)](https://github.com/efekanclk)
-KYK yurtları arası değişim (becayiş) sürecini kolaylaştıran interaktif web uygulaması.
-* **Teknolojiler:** `React.js`, `JavaScript`, `HTML5`, `CSS3`
+* **[Ağ Saldırı Tespiti (ML-IDS)](https://github.com/efekanclk)**  
+  Ağ trafiği verileri üzerinden anomali tespiti yapan makine öğrenmesi projesi. Saldırı türü bazlı performans değerlendirmeleri yapılmıştır.  
+  * **Teknolojiler:** `Python`, `PyTorch`, `Scikit-learn`, `CNN-LSTM`, `XGBoost`
+
+* **[Spring Cloud Config Oracle Demo](https://github.com/efekanclk/spring-cloud-config-oracle-demo)**  
+  Spring JDBC client mimarisi ve merkezi konfigürasyon yönetimi üzerine kurgulanmış örnek bir demo projesi.  
+  * **Teknolojiler:** `Java`, `Spring Cloud`, `Spring JDBC`
 
 ---
 
-### 🏆 Yarışmalar
+### 🏆 Yarışmalar & Başarılar
 * **TEKNOFEST 2025 (5G Konumlandırma):** Türkiye 3.'lüğü *(GAT-GRU-Attention tabanlı hibrit model)*
 
 ---
 
-📫 **Bana Ulaşın:** [LinkedIn](https://linkedin.com/in/efekan-celik) | efecelik4207@gmail.com
 
-<br>
+<div align="center" style="margin-top: 15px;">
+  <img src="https://streak-stats.demolab.com/?user=efekanclk&theme=tokyonight&hide_border=true&title_color=36BCF7" alt="GitHub Streak" />
+</div>
 
-### 📊 GitHub İstatistiklerim
+---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=efekanclk&color=36BCF7&style=flat-square&label=Profil+Görüntülenme" alt="Profile Views" />
-</p>
-
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=efekanclk&layout=donut&theme=tokyonight&hide_border=true&title_color=36BCF7&v=1" alt="Efekan Top Langs" height="195" />
-  <img src="https://github-readme-stats.vercel.app/api?username=efekanclk&show_icons=true&theme=tokyonight&hide_border=true&title_color=36BCF7&v=1" alt="Genel Stats" height="195" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=efekanclk&theme=tokyonight&hide_border=true&title_color=36BCF7" alt="Efekan Streak" />
-</p>
+### 📫 İletişim
+* **LinkedIn:** [efekan-celik](https://linkedin.com/in/efekan-celik)
+* **E-posta:** [efecelik4207@gmail.com](mailto:efecelik4207@gmail.com)
