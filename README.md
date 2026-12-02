@@ -1,56 +1,72 @@
-# <div align="center">Selamlar, ben Efekan <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"></div>
+<div align="center">
+
+# Selam, ben Efekan 👋
+
+<a href="https://github.com/efekanclk">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=520&lines=Yaz%C4%B1l%C4%B1m+M%C3%BChendisli%C4%9Fi+%40+Ankara+%C3%9Cniversitesi;LLM+%C2%B7+Makine+%C3%96%C4%9Frenmesi+%C2%B7+Backend;Yapay+zek%C3%A2y%C4%B1+%C3%BCretime+ta%C5%9F%C4%B1mak" alt="Typing SVG" />
+</a>
+
+</div>
+
+Ankara Üniversitesi Yazılım Mühendisliği 4. sınıf öğrencisiyim. LLM tabanlı sistemler, makine öğrenmesi ve backend geliştirme üzerine çalışıyorum. En çok ilgimi çeken şey, modelleri ölçeklenebilir ve izlenebilir sistemlerle gerçek kullanıma taşımak.
+
+---
+
+### 💼 Deneyim
+
+- **Turkcell** · Yazılım Mühendisliği Stajyeri *(Tem 2026 – Ağu 2026)*  
+  Spring Boot ve Spring Cloud Config ile Oracle DB tabanlı merkezi konfigürasyon sunucusu, servisleri yeniden başlatmadan çalışan asenkron dinamik yenileme.
+- **Grey Collar** · Yazılım Mühendisliği Stajyeri *(Oca 2026 – Şub 2026)*  
+  Otonom yapay zekâ ajan platformu için test senaryoları, LLM çıktı tutarlılığı ve ajan performans metrikleri.
+
+---
+
+### 🚀 Projeler
+
+**AnchoRCA** · Bitirme Projesi *(devam ediyor)*  
+Mikroservis sistemlerinde LLM destekli kök neden analizi. Prometheus, Fluent Bit ve OpenTelemetry telemetrisini anomali tespiti ve çağrı grafiği analiziyle birleştirip yapılandırılmış kök neden raporu üretir.  
+`Python` `Prometheus` `OpenTelemetry` `Fluent Bit` `Isolation Forest` `LLM`
+
+**[KurbanLink](https://github.com/efekanclk/KurbanLink)** · TÜBİTAK 2209-A · [kurbanlink.com](https://kurbanlink.com)  
+Proje lideri olduğum hayvan pazaryeri platformu. İşbirlikçi filtreleme tabanlı öneri motoru, JWT kimlik doğrulamalı REST API ve AWS üzerinde CI/CD.  
+`Django REST Framework` `PostgreSQL` `React` `scikit-learn` `AWS` `GitHub Actions`
+
+**[cvlangelo](https://github.com/oralet86/cvlangelo)** · Mert Fıçıcı ile ekip projesi  
+> *"Heykel zaten mermerin içinde..."*
+
+Tek bir master CV'den yola çıkıp semantik arama ve LLM ile CV'yi iş ilanına göre özelleştiren platform.  
+`FastAPI` `React` `LangChain` `Qdrant` `MongoDB` `Docker`
+
+**[ML-IDS](https://github.com/efekanclk/ml-ids)** · Ekip projesi  
+Ağ trafiğinde makine öğrenmesiyle saldırı tespiti ve model karşılaştırması.  
+`PyTorch` `XGBoost` `CatBoost` `CNN-LSTM`
+
+**[Spring Cloud Config Oracle Demo](https://github.com/efekanclk/spring-cloud-config-oracle-demo)**  
+Oracle DB tabanlı merkezi konfigürasyon yönetimi örneği.  
+`Java` `Spring Cloud Config` `Spring JDBC`
+
+---
+
+### 🏆 Başarılar & Yayın
+
+- 🥉 **TEKNOFEST 2025 5G Konumlandırma** · Türkiye 3.'lüğü *(5Gordion takımı)*
+- 📄 **Hybrid Deep Learning for 5G Positioning** · BalkanCom 2026 · [IEEE Xplore](https://ieeexplore.ieee.org/document/11605042)
+
+---
+
+### 🛠️ Teknolojiler
+
+**AI & ML** · `PyTorch` `scikit-learn` `XGBoost` `LangChain` `Qdrant` `Pandas`  
+**Backend** · `Java` `Spring Boot` `Python` `FastAPI` `Django`  
+**Veritabanı** · `PostgreSQL` `Oracle` `MySQL` `MongoDB`  
+**DevOps** · `Docker` `AWS` `GitHub Actions` `Prometheus` `OpenTelemetry`
+
+---
 
 <div align="center">
-  Ankara Üniversitesi'nde <b>Yazılım Mühendisliği</b> okuyorum. Ölçeklenebilir backend mimarileri, makine öğrenmesi modelleri ve veri odaklı sistemler tasarlamaya tutkulu bir yazılım geliştiricisiyim. 🚀
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-efekan--celik-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/efekan-celik)
+[![Web](https://img.shields.io/badge/Web-efekancelik.com-36BCF7?style=flat&logo=googlechrome&logoColor=white)](https://efekancelik.com)
+[![Mail](https://img.shields.io/badge/Mail-efecelik4207%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:efecelik4207@gmail.com)
+
 </div>
-
----
-
-### 💻 Teknolojiler & Yetkinlikler
-
-| Kategori | Teknolojiler & Araçlar |
-| :--- | :--- |
-| **Diller** | `Python`, `JavaScript`, `Java` |
-| **Backend & Veritabanı** | `Django`, `Spring`, `MySQL`, `MongoDB` |
-| **Yapay Zeka & Veri Bilimi** | `PyTorch`, `Scikit-learn`, `Pandas`, `NumPy`, `XGBoost`, `LangChain`, `vLLM` |
-| **DevOps & Araçlar** | `Docker`, `AWS`, `Git`, `GitHub Actions (CI/CD)`, `Scapy`, `MCP` |
-
----
-
-### 🚀 Öne Çıkan Projeler
-
-* **[CVLangelo](https://github.com/oralet86/CVlangelo)**  
-  > *"The sculpture is already complete within the marble block..."*  
-  AI destekli CV özelleştirme uygulaması. Tek bir kapsamlı master CV'den yola çıkarak; iş ilanlarını analiz eder, semantik arama ile en ilgili deneyimleri seçer, GitHub entegrasyonuyla repoları inceler ve rol için en uygun CV'yi hedeflenen platforma (Google Docs, Figma, Canva vb.) aktarır.  
-  * **Geliştiriciler:** Mert Fıçıcı, Efekan Çelik  
-  * **Teknolojiler:** `FastAPI`, `React.js`, `LangChain`, `MongoDB`, `Beanie ORM`, `vLLM`, `GitHub MCP`
-
-* **[KurbanLink (TÜBİTAK 2209-A)](https://github.com/efekanclk/KurbanLink)**  
-  Kapsamlı bir pazar yeri (marketplace) platformu. Rol tabanlı yetkilendirme ve içerik tabanlı öneri motoru içerir.  
-  * **Teknolojiler:** `Django`, `Django REST Framework`, `AWS`, `MySQL`, `GitHub Actions`
-
-* **[Ağ Saldırı Tespiti (ML-IDS)](https://github.com/efekanclk)**  
-  Ağ trafiği verileri üzerinden anomali tespiti yapan makine öğrenmesi projesi. Saldırı türü bazlı performans değerlendirmeleri yapılmıştır.  
-  * **Teknolojiler:** `Python`, `PyTorch`, `Scikit-learn`, `CNN-LSTM`, `XGBoost`
-
-* **[Spring Cloud Config Oracle Demo](https://github.com/efekanclk/spring-cloud-config-oracle-demo)**  
-  Spring JDBC client mimarisi ve merkezi konfigürasyon yönetimi üzerine kurgulanmış örnek bir demo projesi.  
-  * **Teknolojiler:** `Java`, `Spring Cloud`, `Spring JDBC`
-
----
-
-### 🏆 Yarışmalar & Başarılar
-* **TEKNOFEST 2025 (5G Konumlandırma):** Türkiye 3.'lüğü *(GAT-GRU-Attention tabanlı hibrit model)*
-
----
-
-
-<div align="center" style="margin-top: 15px;">
-  <img src="https://streak-stats.demolab.com/?user=efekanclk&theme=tokyonight&hide_border=true&title_color=36BCF7" alt="GitHub Streak" />
-</div>
-
----
-
-### 📫 İletişim
-* **LinkedIn:** [efekan-celik](https://linkedin.com/in/efekan-celik)
-* **E-posta:** [efecelik4207@gmail.com](mailto:efecelik4207@gmail.com)
